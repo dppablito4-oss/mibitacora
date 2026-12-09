@@ -105,7 +105,7 @@ export default function ModulosSection() {
   const activeModules = (modules || []).filter(m => m.active !== false);
 
   return (
-    <section id="modulos" className="relative py-24">
+    <section id="modulos" className="relative py-12 md:py-16 scroll-mt-20">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: -20 }}

@@ -3,7 +3,7 @@ import { Radar, Mail } from 'lucide-react';
 
 export default function ContactoSection({ profile }) {
   return (
-    <section id="contacto" className="relative py-24 overflow-hidden">
+    <section id="contacto" className="relative py-12 md:py-16 scroll-mt-20 overflow-hidden">
       {/* Background orbs */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-tesseract-500/[0.04] rounded-full filter blur-[100px] pointer-events-none" />
       <div className="absolute bottom-0 right-0 w-80 h-80 bg-tesseract-800/[0.06] rounded-full filter blur-[80px] pointer-events-none" />

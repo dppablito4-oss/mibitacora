@@ -4,20 +4,20 @@ import { ExternalLink, Globe } from 'lucide-react';
 export default function ProyectosSection({ projects }) {
   // Colores de acento para los gradientes de preview
   const ACCENT_STYLES = [
-    { gradient: 'from-cyan-500/20 via-blue-500/10 to-transparent', dot: 'bg-cyan-400', ring: 'ring-cyan-500/20' },
-    { gradient: 'from-emerald-500/20 via-teal-500/10 to-transparent', dot: 'bg-emerald-400', ring: 'ring-emerald-500/20' },
-    { gradient: 'from-purple-500/20 via-violet-500/10 to-transparent', dot: 'bg-purple-400', ring: 'ring-purple-500/20' },
-    { gradient: 'from-amber-500/20 via-orange-500/10 to-transparent', dot: 'bg-amber-400', ring: 'ring-amber-500/20' },
+    { gradient: 'from-cyan-500/20 via-blue-500/10 to-transparent' },
+    { gradient: 'from-emerald-500/20 via-teal-500/10 to-transparent' },
+    { gradient: 'from-purple-500/20 via-violet-500/10 to-transparent' },
+    { gradient: 'from-amber-500/20 via-orange-500/10 to-transparent' },
   ];
 
   return (
-    <section id="proyectos" className="relative py-24">
+    <section id="proyectos" className="relative py-12 md:py-16 scroll-mt-20">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: -20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="mb-16 text-center"
+          className="mb-8 text-center md:mb-10"
         >
           <h2 className="text-glow mb-4 text-3xl font-bold uppercase tracking-widest text-white md:text-4xl">Operaciones Base</h2>
           <div className="mx-auto mb-6 h-1 w-24 bg-tesseract-500 shadow-[0_0_10px_rgba(6,182,212,0.8)]"></div>
@@ -78,11 +78,6 @@ export default function ProyectosSection({ projects }) {
                     ))}
                   </div>
 
-                  {/* Live indicator */}
-                  <div className="mt-5 pt-4 border-t border-slate-800/60 flex items-center gap-2 text-xs font-mono text-tesseract-500/80">
-                    <span className={`w-2 h-2 ${accent.dot} rounded-full animate-pulse`} />
-                    <span className="tracking-wider">ONLINE · OPERATIVO</span>
-                  </div>
                 </div>
               </motion.a>
             );

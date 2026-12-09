@@ -1,9 +1,8 @@
 import { motion } from 'framer-motion';
-import { User } from 'lucide-react';
 
 export default function ExpedienteSection({ profile, hobbies }) {
   return (
-    <section id="expediente" className="relative py-20">
+    <section id="expediente" className="relative py-12 md:py-16 scroll-mt-20">
       <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -11,10 +10,6 @@ export default function ExpedienteSection({ profile, hobbies }) {
           viewport={{ once: true, margin: "-50px" }}
           className="text-center mb-10"
         >
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-tesseract-500/20 bg-tesseract-500/5 text-tesseract-400 text-xs font-mono font-bold tracking-widest uppercase mb-4">
-            <User size={12} />
-            DOSSIER PERSONAL
-          </div>
           <h2 className="text-glow mb-4 text-3xl font-bold uppercase tracking-widest text-white md:text-4xl">
             Sobre Mí
           </h2>
