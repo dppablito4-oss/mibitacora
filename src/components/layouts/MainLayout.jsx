@@ -11,13 +11,11 @@ import { useSiteConfig } from '../../lib/useSiteConfig';
 export default function MainLayout() {
   const location = useLocation();
   const { theme } = useSiteConfig();
-  const isHome = location.pathname === '/';
   const isFullscreenPage = ['/login', '/admin'].some(r => location.pathname.startsWith(r));
   const hideFooter = ['/login', '/admin', '/tripticos', '/scanner'].some(r => location.pathname.startsWith(r));
 
   return (
     <div className="relative min-h-screen bg-transparent transition-colors duration-300">
-      {!isHome && <>
       {/* Fondo espacial interactivo */}
       <SpaceBackground theme={theme} />
 
@@ -25,16 +23,15 @@ export default function MainLayout() {
       <CustomCursor theme={theme} />
 
       {!isFullscreenPage && <Header />}
-      </>}
 
       <main className="relative z-10">
         <Outlet />
       </main>
 
-      {!isHome && !hideFooter && <Footer />}
-      {!isHome && !isFullscreenPage && <SpaceCopilot />}
-      {!isHome && !isFullscreenPage && <ScrollToTop />}
-      {!isHome && !isFullscreenPage && <CookieBanner />}
+      {!hideFooter && <Footer />}
+      {!isFullscreenPage && <SpaceCopilot />}
+      {!isFullscreenPage && <ScrollToTop />}
+      {!isFullscreenPage && <CookieBanner />}
     </div>
   );
 }

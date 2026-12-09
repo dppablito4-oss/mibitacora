@@ -27,7 +27,6 @@ export default function Header() {
     e.preventDefault();
     closeMenu();
 
-    targetId = ({ expediente: 'sobre-mi', arsenal: 'experiencia', servicios: 'contacto' })[targetId] || targetId;
     if (location.pathname === '/') {
       const element = document.getElementById(targetId);
       if (element) {
